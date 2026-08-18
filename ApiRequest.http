@@ -1,0 +1,30 @@
+### GET request to example server
+
+
+###
+
+GET http://localhost:8081/products/2
+
+###
+
+POST http://localhost:8081/products
+Content-Type: application/json
+
+{
+  "name": "Iphone 14",
+  "price": 19.99
+}
+
+###
+
+#### PUT request to example server
+PUT http://localhost:8081/products/2
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "Iphone 14 Pro",
+  "price": 29.99
+}
+
+###
